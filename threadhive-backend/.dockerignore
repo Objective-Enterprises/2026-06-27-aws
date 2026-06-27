@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+
+# Never bake secrets into the image — injected at runtime via --env-file
+.env
+.env.*
+!.env.example
+
+# Dev / test artifacts not needed in the runtime image
+tests
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.md

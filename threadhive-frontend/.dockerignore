@@ -1,0 +1,15 @@
+node_modules
+dist
+npm-debug.log
+
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.md
+
+# Dev / test artifacts not needed for the build
+tests
+coverage
+.env
+.env.*
